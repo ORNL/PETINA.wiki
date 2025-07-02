@@ -11,7 +11,7 @@ We are actively working on the following areas:
 - **Integrating Count Sketch Algorithms and Budget Accountant**
   - Added support for Count Sketch and CSVec mechanisms
 
-- **Making PETINA more professional**
+- **Making PETINA page more professional**
 ---
 
 ## In Progress
@@ -46,7 +46,7 @@ We are actively working on the following areas:
 
 For ongoing collaboration or questions, contact:
 
-**Oliver Kotevska** – [KOTEVSKAO@ORNL.GOV](mailto:KOTEVSKAO@ORNL.GOV)
+**[Oliver Kotevska](mailto:KOTEVSKAO@ORNL.GOV)**
 
 ---
 
