@@ -33,7 +33,7 @@ We are actively working on the following areas:
 
 ---
 
-## 🛠 Development Philosophy
+## Development Philosophy
 
 - Keep mechanisms modular and testable
 - Prioritize real-world utility (e.g. integration into ML pipelines)
