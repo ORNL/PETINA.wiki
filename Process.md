@@ -4,7 +4,7 @@ This page outlines the current state of the PETINA project, what we are working 
 
 ---
 
-## ✅ Current Focus Areas (July 2025)
+## Current Focus Areas (July 2025)
 
 We are actively working on the following areas:
 
@@ -14,7 +14,7 @@ We are actively working on the following areas:
 - **Making PETINA more professional**
 ---
 
-## 🔄 In Progress
+## In Progress
 
 - [x] Build end-to-end tutorials for:
   - Frequency estimation
@@ -29,7 +29,7 @@ We are actively working on the following areas:
 
 - Modify to work with NVFlare
 - Implement more alhorithms
-- 📦 Prepare for release on PyPI with versioned changelog and setup
+- Prepare for release on PyPI with versioned changelog and setup
 
 ---
 
@@ -42,7 +42,7 @@ We are actively working on the following areas:
 
 ---
 
-## 👥 Contributors and Coordination
+## Contributors and Coordination
 
 For ongoing collaboration or questions, contact:
 
