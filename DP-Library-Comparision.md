@@ -45,3 +45,11 @@
 |Staircase|❌|❌|❌|❌|✅|❌|
 |TreeHistogram (by [Bassily et al])|❌|✅|❌|❌|❌|❌|
 |Vector|❌|❌|❌|❌|✅|❌|
+
+### Metrics - Evaluation
+|Metrics - Tool| PETINA | pure-LDP | SmartNoise | PyDP | IBM diffprivlib | Opacus |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+|Budget Accounting|✅|❌|❌|✅|✅|✅|
+|IBM Budget Accountant|✅|❌|❌|✅|✅|❌|
+|Meta Budget Accountant|❌|❌|❌|❌|❌|✅|
+| **Specific Evaluation Metrics** | *Not explicitly documented as separate metrics* | - **Frequency Oracle:** MAE, MSE, MDAE, Largest/Smallest Error, Error over Top-K.<br>- **Heavy Hitter:** Precision, Recall, F1, TP/FP, Avg. Freq. Error, MSE over Top-K. | - **Accuracy Guarantees:** Measures like error bounds for mechanisms (Laplace/Gaussian).<br>- **Utility Trade-offs:** General utility analysis for various queries (SUM, COUNT, AVG, HISTOGRAM) and synthetic data generation. | - **Noise Confidence Interval:** Quantifies noise added for privacy budget.<br>- **Utility Metrics:** Error rate, threshold bounds, entropy relative errors, sensitivity indices for various queries (Sum, Mean, Standard Deviation). | - **Utility vs. Privacy:** Standard accuracy metrics (e.g., test accuracy for ML models) vs. epsilon/delta.<br>- **Bias & Variance:** For specific mechanisms. | - **Privacy Budget (ε, δ):** Tracked by PrivacyEngine.<br>- **Utility Metrics:** Often assessed by model performance (accuracy, loss) post-DP-SGD.<br>- **Calibration Metrics:** (Less common in direct Opacus API, more in Meta research) |
