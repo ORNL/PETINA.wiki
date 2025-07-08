@@ -12,36 +12,36 @@
 | **Integration with ML** | ---    | ---      | ✅         | ✅   | ---            | ✅     |
 | **Can Users Include New Algorithms?** | --- | ✅ | ✅ | ✅ | --- | --- |
 
-## Implemented Algorithms Comparison
+### Implemented Algorithms Comparison
 
-| Mechanism                 | PETINA | pure-LDP | SmartNoise | PyDP | IBM diffprivlib | Opacus |
-| :------------------------ | :----: | :------: | :--------: | :--: | :-------------: | :----: |
-| **Gaussian** | ✅     | ❌       | ✅         | ❌   | ✅             | ✅     |
-| **Laplace** | ✅     | ❌       | ✅         | ✅   | ✅             | ❌     |
-| **Renyi-Gaussian** | ✅     | ❌       | ✅         | ❌   | ✅             | ✅     |
-| Exponential               | ✅     | ❌       | ❌         | ❌   | ✅             | ❌     |
-| Above Threshold Sparse Vector Technique | ✅     | ❌       | ❌         | ❌   | ❌             | ❌     |
-| Apple's [Count Mean Sketch (CMS / HCMS)] | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Apple's Sequence Fragment Puzzle algorithm | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Binary                    | ❌     | ❌       | ❌         | ❌   | ✅             | ❌     |
-| Bingham                   | ❌     | ❌       | ❌         | ❌   | ✅             | ❌     |
-| Direct Encoding / Generalised Randomised Response | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Discrete Laplace          | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Fast Local Hashing a heuristic variant of OLH | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| **Flip Coin** | ✅     | ❌       | ❌         | ❌   | ❌             | ❌     |
-| Generic private sketching protocols (SketchResponse) | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Geometric                 | ❌     | ❌       | ❌         | ❌   | ✅             | ❌     |
-| Geometric Laplace         | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Google's RAPPOR i.e DE combined with Bloom filters | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| [Hadamard Response]       | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Hadamard Mechanism        | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Histogram Encoding        | ✅     | ❌       | ❌         | ❌   | ❌             | ❌     |
-| Local Hashing             | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Percentile Privacy        | ✅     | ❌       | ❌         | ❌   | ❌             | ❌     |
-| Prefix Extending Method   | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Prunning                  | ✅     | ❌       | ❌         | ❌   | ❌             | ❌     |
-| Prunning Adaptive         | ✅     | ❌       | ❌         | ❌   | ❌             | ❌     |
-| Snapping                  | ❌     | ❌       | ❌         | ❌   | ✅             | ❌     |
-| Staircase                 | ❌     | ❌       | ❌         | ❌   | ✅             | ❌     |
-| TreeHistogram (by [Bassily et al]) | ❌     | ✅       | ❌         | ❌   | ❌             | ❌     |
-| Vector                    | ❌     | ❌       | ❌         | ❌   | ✅             | ❌     |
+| Mechanism | PETINA | pure-LDP | SmartNoise | PyDP | IBM diffprivlib | Opacus |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+|**Gaussian**|✅|❌|✅|❌|✅|✅|
+|**Laplace**|✅|❌|✅|✅|✅|❌|
+|**Renyi-Gaussian**|✅|❌|✅|❌|✅|✅|
+|Exponential|✅|❌|❌|❌|✅|❌|
+|Above Threshold Sparse Vector Technique|✅|❌|❌|❌|❌|❌|
+|Apple's [Count Mean Sketch (CMS / HCMS)]|❌|✅|❌|❌|❌|❌|
+|Apple's Sequence Fragment Puzzle algorithm|❌|✅|❌|❌|❌|❌|
+|Binary|❌|❌|❌|❌|✅|❌|
+|Bingham|❌|❌|❌|❌|✅|❌|
+|Direct Encoding / Generalised Randomised Response|❌|✅|❌|❌|❌|❌|
+|Discrete Laplace|❌|✅|❌|❌|❌|❌|
+|Fast Local Hashing a heuristic variant of OLH|❌|✅|❌|❌|❌|❌|
+|**Flip Coin**|✅|❌|❌|❌|❌|❌|
+|Generic private sketching protocols (SketchResponse)|❌|✅|❌|❌|❌|❌|
+|Geometric|❌|❌|❌|❌|✅|❌|
+|Geometric Laplace|❌|✅|❌|❌|❌|❌|
+|Google's RAPPOR i.e DE combined with Bloom filters|❌|✅|❌|❌|❌|❌|
+|[Hadamard Response]|❌|✅|❌|❌|❌|❌|
+|Hadamard Mechanism|❌|✅|❌|❌|❌|❌|
+|Histogram Encoding|✅|❌|❌|❌|❌|❌|
+|Local Hashing|❌|✅|❌|❌|❌|❌|
+|Percentile Privacy|✅|❌|❌|❌|❌|❌|
+|Prefix Extending Method|❌|✅|❌|❌|❌|❌|
+|Prunning|✅|❌|❌|❌|❌|❌|
+|Prunning Adaptive|✅|❌|❌|❌|❌|❌|
+|Snapping|❌|❌|❌|❌|✅|❌|
+|Staircase|❌|❌|❌|❌|✅|❌|
+|TreeHistogram (by [Bassily et al])|❌|✅|❌|❌|❌|❌|
+|Vector|❌|❌|❌|❌|✅|❌|
