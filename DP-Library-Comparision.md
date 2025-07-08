@@ -1,4 +1,4 @@
-## Differential Privacy (DP) Libraries Comparison
+
 ### Overview of DP Libraries 
 | Feature                 | PETINA | pure-LDP | SmartNoise | PyDP | IBM diffprivlib | Opacus |
 | :---------------------- | :----: | :------: | :--------: | :--: | :-------------: | :----: |
