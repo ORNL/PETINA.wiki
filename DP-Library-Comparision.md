@@ -26,6 +26,7 @@
 |CountSketch|✅|❌|❌|❌|❌|❌|
 |Direct Encoding / Generalised Randomised Response|❌|❌|❌|❌|❌|
 |Discrete Laplace|❌|❌|❌|❌|❌|
+|Dynamic Optimization|✅|❌|❌|❌|❌|
 |Fast Local Hashing a heuristic variant of OLH|❌|❌|❌|❌|❌|
 |Flip Coin|❌|❌|❌|❌|❌|
 |Generic private sketching protocols (SketchResponse)|❌|❌|❌|❌|❌|
