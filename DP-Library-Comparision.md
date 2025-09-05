@@ -7,7 +7,7 @@
 | **Focus: Central DP?** | ✅      | ✅         | ✅   | ✅             | ✅     |
 | **Python Language** | ✅        | ✅         | ✅   | ✅             | ✅     |
 | **PyTorch Integration?**| ✅       | ✅         | ❌   | ❌             | ✅     |
-| **Integration with ML** | ✅    | ✅         | ✅   | ---            | ✅     |
+| **Integration with ML** | ✅    | ✅         | ✅   | ✅            | ✅     |
 | **Can Users Include New Algorithms?** | ✅  | ✅ | ✅ | --- | --- |
 
 ### Implemented Algorithms Comparison
